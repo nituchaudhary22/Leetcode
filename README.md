@@ -496,4 +496,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/nituchaudhary22/Leetcode/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/nituchaudhary22/Leetcode/tree/master/0090-subsets-ii) |
 | [0216-combination-sum-iii](https://github.com/nituchaudhary22/Leetcode/tree/master/0216-combination-sum-iii) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/nituchaudhary22/Leetcode/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
